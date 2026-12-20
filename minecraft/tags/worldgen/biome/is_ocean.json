@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ocean_world:thermal_depths",
+    "ocean_world:sulfur_depths",
+    "ocean_world:magnetic_abyss",
+    "ocean_world:amber_reef",
+    "ocean_world:bone_graveyard"
+  ]
+}

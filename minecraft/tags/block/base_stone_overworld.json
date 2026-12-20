@@ -1,0 +1,46 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:blackstone",
+    {
+      "id": "alexscaves:sulfur",
+      "required": false
+    },
+    {
+      "id": "alexscaves:radrock",
+      "required": false
+    },
+    {
+      "id": "alexscaves:scrap_metal",
+      "required": false
+    },
+    {
+      "id": "alexscaves:cinder_block",
+      "required": false
+    },
+    {
+      "id": "alexscaves:galena",
+      "required": false
+    },
+    {
+      "id": "alexscaves:metal_swarf",
+      "required": false
+    },
+    {
+      "id": "alexscaves:ambersol",
+      "required": false
+    },
+    {
+      "id": "alexscaves:guanostone",
+      "required": false
+    },
+    {
+      "id": "alexscaves:guano_block",
+      "required": false
+    },
+    {
+      "id": "alexscaves:coprolith",
+      "required": false
+    }
+  ]
+}

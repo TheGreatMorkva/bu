@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:blackstone",
+    {
+      "id": "alexscaves:sulfur",
+      "required": false
+    },
+    {
+      "id": "alexscaves:radrock",
+      "required": false
+    }
+  ]
+}

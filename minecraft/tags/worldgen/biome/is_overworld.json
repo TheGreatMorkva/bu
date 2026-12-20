@@ -1,0 +1,63 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:abyssal_chasm",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:cold_trench",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:coral_reef",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:deep_coral_reef",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:deep_warm_ocean",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:frozen_trench",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:lukewarm_trench",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:tide_pools",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:warm_trench",
+      "required": false
+    },
+    "minecraft:cold_ocean",
+    "minecraft:deep_cold_ocean",
+    "minecraft:deep_dark",
+    "minecraft:deep_frozen_ocean",
+    "minecraft:deep_lukewarm_ocean",
+    "minecraft:deep_ocean",
+    "minecraft:dripstone_caves",
+    "minecraft:frozen_ocean",
+    "minecraft:lukewarm_ocean",
+    "minecraft:lush_caves",
+    "minecraft:ocean",
+    "minecraft:warm_ocean",
+    "ocean_world:amber_reef",
+    "ocean_world:bone_graveyard",
+    "ocean_world:coral_grotto",
+    "ocean_world:crystal_hollow",
+    "ocean_world:flesh_caverns",
+    "ocean_world:glow_grotto",
+    "ocean_world:magnetic_abyss",
+    "ocean_world:prismarine_vault",
+    "ocean_world:sulfur_depths",
+    "ocean_world:thermal_depths"
+  ]
+}

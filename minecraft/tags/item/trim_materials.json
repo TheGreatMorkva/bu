@@ -1,0 +1,33 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:iron_ingot",
+    "minecraft:copper_ingot",
+    "minecraft:gold_ingot",
+    "minecraft:lapis_lazuli",
+    "minecraft:emerald",
+    "minecraft:diamond",
+    "minecraft:netherite_ingot",
+    "minecraft:redstone",
+    "minecraft:quartz",
+    "minecraft:bubble_coral",
+    "minecraft:bubble_coral_fan",
+    "minecraft:bubble_coral_block",
+    {
+      "id": "hybrid_aquatic:rose_coral",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:rose_coral_fan",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:rose_coral_block",
+      "required": false
+    },
+    {
+      "id": "aquamirae:abyssal_amethyst",
+      "required": false
+    }
+  ]
+}
